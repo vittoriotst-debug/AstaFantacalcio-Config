@@ -3,5 +3,5 @@
   "simulator": "http://10.0.2.2:56980/",
   "smartphone": "http://vtesta-nb.tail3fbb0f.ts.net:56980/",
   "apiBaseAddress": "https://vtesta-nb.tail3fbb0f.ts.net/",
-  "apiBaseAddressV2": "https://vtesta-nb.tail3fbb0f.ts.net/api-v2/"
+  "apiBaseAddressV2": "https://astafantaleghe.it/api-v2/"
 }
